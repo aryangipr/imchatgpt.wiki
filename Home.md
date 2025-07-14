@@ -1,0 +1,1 @@
+Welcome to the [imchatgpt](https://imchatgpt.netlify.app/) wiki!
